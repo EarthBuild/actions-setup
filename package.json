@@ -45,6 +45,6 @@
     "vitest": "5.1.2"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-musl": "4.70.0"
+    "@rollup/rollup-linux-x64-musl": "4.70.1"
   }
 }
